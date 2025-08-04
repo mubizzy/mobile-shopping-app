@@ -93,7 +93,7 @@ This will create the necessary table with the correct permissions for storing an
 ## Using the Products Feature
 
 1. Navigate to the Home screen
-2. Click on "See All" in the Featured Products section to view all products
+2. Click on "Product" in the Featured Products section to view all products
 3. On the Product List screen, click "Add New" to add a new product
 4. Fill in the product details and click "Add Product" to save
 
