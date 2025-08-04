@@ -23,7 +23,6 @@ A mobile shopping application built with React Native, Expo, React Navigation, Z
 
 ```bash
 git clone <repository-url>
-cd react-assesment
 ```
 
 2. Install dependencies
